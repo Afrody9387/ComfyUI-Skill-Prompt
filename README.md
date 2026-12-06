@@ -116,6 +116,8 @@ comfyui_skill_prompt/
 - `max_tokens`：最大输出预算；推理模型可能需要更高预算才能生成正文。
 - `max_context_chars`：加载指南的字符数上限，不是 token 数。超限时报错，不会截断；请根据服务上下文长度调整。
 - 图片输出 `prompt`、视频输出 `video_prompt`；另有实际加载的 `skill_context` 和文件清单 `load_report`。
+- `output_instruction` 显示为紧凑的“补充输出要求（可选）”单行输入栏。
+- 主输入框使用 ComfyUI 原生布局；需要查看最终提示词时，将 `prompt` / `video_prompt` 输出连接到文本显示节点。
 
 ## 接口兼容与更新
 
